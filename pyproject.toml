@@ -1,0 +1,24 @@
+[project]
+name = "nepremicnine-net-parser"
+version = "0.1.0"
+description = "Scraper za nepremicnine.net z obvestili prek Telegrama in e-pošte."
+requires-python = ">=3.10"
+py-modules = ["nepremicnine_parse"]
+dependencies = [
+    "beautifulsoup4>=4.12.0",
+    "pandas>=2.0.0",
+    "playwright>=1.40.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = []
+include = ["nepremicnine_parse.py"]

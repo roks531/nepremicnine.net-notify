@@ -1,0 +1,21 @@
+# Python / okolje
+__pycache__/
+*.py[cod]
+*.log
+.python-version
+.venv/
+.ruff_cache/
+
+# Uporabniške nastavitve
+.env
+.env.*
+!.env.example
+links.csv
+
+# Playwright
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
